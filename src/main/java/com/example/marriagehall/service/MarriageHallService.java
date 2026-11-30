@@ -1,0 +1,17 @@
+package com.example.marriagehall.service;
+
+import java.time.LocalDate;
+import java.util.List;
+
+import com.example.marriagehall.dto.HallBookingDTO;
+
+public interface MarriageHallService {
+    HallBookingDTO addBooking(HallBookingDTO dto);
+    List<HallBookingDTO> getAllBookings();
+    HallBookingDTO getBookingById(Integer id);
+    HallBookingDTO updateBooking(Integer id, HallBookingDTO dto);
+    void cancelBooking(Integer id);
+    List<HallBookingDTO> getBookingsByDateRange(LocalDate start, LocalDate end);
+    List<HallBookingDTO> getBookingsByMinimumCapacity(Integer capacity);
+    List<HallBookingDTO> getBookingsByStatus(String status);
+}
