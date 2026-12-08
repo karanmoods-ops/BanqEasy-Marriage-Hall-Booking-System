@@ -113,7 +113,4 @@ For request examples, validation rules, and response details, see API_DOCUMENTAT
 Testing
 Refer to TESTING_GUIDE.md for setup checks, sample requests, test cases, and suggested screenshots for project evaluation.
 
-Author
-Karan M
-
-GitHub: karanmoods-ops
+ 
