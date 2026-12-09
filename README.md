@@ -266,4 +266,28 @@ This project is intended for educational and learning purposes.
 
 ## 📸 Screenshots
 
- 
+##output 1 : 
+
+<img width="1897" height="962" alt="Dashboarad" src="https://github.com/user-attachments/assets/fd15a4c4-498e-473f-b7a7-8246406c85c0" />
+
+##output 2 :
+
+<img width="1872" height="702" alt="Bookind directory" src="https://github.com/user-attachments/assets/d9b5b98c-17b9-4766-aad7-eedaffea25d4" />
+
+##output 3 : 
+
+<img width="1825" height="492" alt="booking reports" src="https://github.com/user-attachments/assets/a273a0df-4e2e-46dc-a8f4-f1703129b394" />
+
+##output 4 : 
+
+<img width="1917" height="976" alt="Booking" src="https://github.com/user-attachments/assets/95265ed4-691b-4de0-aa30-69dd42bf5721" />
+
+##output 5 : 
+
+<img width="1827" height="932" alt="Edit bookin" src="https://github.com/user-attachments/assets/76dab5ca-d513-459e-a64f-349dd4f31a8b" />
+
+##output 6 : 
+
+<img width="1892" height="780" alt="delete boking" src="https://github.com/user-attachments/assets/8abb50d3-b3bb-4e9c-bcb9-a7c2ddb1141c" />
+
+
